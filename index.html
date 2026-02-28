@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html lang="es-409">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" type="image/x-icon" href="./assets/favicon.png">
+    <title>Meteora</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+    <link rel="stylesheet" href="estilos.css">
+</head>
+
+<body>
+
+    <nav class="navbar navbar-expand-md bg-body-tertiary">
+        <div class="container-fluid">
+            <a class="navbar-brand" href="#">Meteora</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false"
+                aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                <ul class="navbar-nav me-auto">
+                    <li class="nav-item">
+                        <a class="nav-link active" aria-current="page" href="#">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#">Tiendas</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#">Novedades</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#">Promociones</a>
+                    </li>
+                </ul>
+                <form class="d-flex" role="search">
+                    <input class="form-control me-2" type="search" placeholder="Ingresa el Producto"
+                        aria-label="Buscar">
+                    <button class="btn btn-outline-success" type="submit">Buscar</button>
+                </form>
+            </div>
+        </div>
+    </nav>
+
+    <div id="carouselExampleCaptions" class="carousel slide" data-bs-ride="carousel">
+        <div class="carousel-indicators">
+            <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="0" class="active"
+                aria-current="true" aria-label="Slide 1"></button>
+            <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="1"
+                aria-label="Slide 2"></button>
+            <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="2"
+                aria-label="Slide 3"></button>
+        </div>
+        <div class="carousel-inner">
+            <div class="carousel-item active">
+                <img class="w-100 img-fluid d-md-none" src="./assets/Mobile/banner1-mobile.png" alt="modelo femenina vistiendo una blusa fluorecente, en fondo lila">
+                <img class="w-100 img-fluid d-none d-md-block d-xl-none" src="./assets/Tablet/banner1-tablet.png" alt="modelo femenina vistiendo una blusa fluorecente, en fondo lila">
+                <img class="w-100 img-fluid d-none d-xl-block" src="./assets/Desktop/banner1-desktop.png" alt="modelo femenina vistiendo una blusa fluorecente, en fondo lila">
+
+                <div class="carousel-caption d-none d-md-block">
+                    <h5>First slide label</h5>
+                    <p>Some representative placeholder content for the first slide.</p>
+                </div>
+            </div>
+            <div class="carousel-item">
+                <img class="w-100 img-fluid d-md-none" src="./assets/Mobile/banner2-mobile.png" alt="modelo femenina vistiendo una blusa fluorecente, en fondo lila">
+                <img class="w-100 img-fluid d-none d-md-block d-xl-none" src="./assets/Tablet/banner2-tablet.png" alt="modelo femenina vistiendo una blusa fluorecente, en fondo lila">
+                <img class="w-100 img-fluid d-none d-xl-block" src="./assets/Desktop/banner2-desktop.png" alt="modelo femenina vistiendo una blusa fluorecente, en fondo lila">
+                <div class="carousel-caption d-none d-md-block">
+                    <h5>Second slide label</h5>
+                    <p>Some representative placeholder content for the second slide.</p>
+                </div>
+            </div>
+            <div class="carousel-item">
+                <img class="w-100 img-fluid d-md-none" src="./assets/Mobile/banner3-mobile.png" alt="modelo femenina vistiendo una blusa fluorecente, en fondo lila">
+                <img class="w-100 img-fluid d-none d-md-block d-xl-none" src="./assets/Tablet/banner3-tablet.png" alt="modelo femenina vistiendo una blusa fluorecente, en fondo lila">
+                <img class="w-100 img-fluid d-none d-xl-block" src="./assets/Desktop/banner3-desktop.png" alt="modelo femenina vistiendo una blusa fluorecente, en fondo lila">
+                <div class="carousel-caption d-none d-md-block">
+                    <h5>Third slide label</h5>
+                    <p>Some representative placeholder content for the third slide.</p>
+                </div>
+            </div>
+        </div>
+        <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleCaptions"
+            data-bs-slide="prev">
+            <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Anterior</span>
+        </button>
+        <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleCaptions"
+            data-bs-slide="next">
+            <span class="carousel-control-next-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Siguiente</span>
+        </button>
+    </div>
+
+    <h2 class="text-center my-3 mt-xl-5">Búsqueda por Categoría:</h2>
+
+    <div class="container row mx-auto g-4" style="background-color: white">
+        <div class="col-6 col-md-4 col-xxl-2">
+            <div class="card rounded-0 border-0">
+                <img class="w-100 img-fluid d-md-none d-lg-none d-xl-none" src="./assets/Mobile/categorias/categoria-abrigos.png" class="card-img-top" alt="Un abrigo color marron con un fondo color amarillo "></img>
+                <img class="w-100 img-fluid d-none d-md-block d-xl-none" src="./assets/Tablet/categorias/categoria-abrigos.png" class="card-img-top" alt="Un abrigo color marron con un fondo color amarillo "></img>
+                <img class="w-100 img-fluid d-none d-xl-block" src="./assets/Desktop/categorias/categoria-abrigos.png" class="card-img-top" alt="Un abrigo color marron con un fondo color amarillo "></img>
+                <div style="background-color:black" class="card-header">
+                    <p style="color: white" class="text-center m-1">Abrigos</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-6 col-md-4 col-xxl-2">
+            <div class="card rounded-0 border-0">
+                <img class="w-100 img-fluid d-md-none d-lg-none d-xl-none" src="./assets/Mobile/categorias/categoria-calzados.png" class="card-img-top" alt="Un abrigo color marron con un fondo color amarillo "></img>
+                <img class="w-100 img-fluid d-none d-md-block d-xl-none" src="./assets/Tablet/categorias/categoria-calzados.png" class="card-img-top" alt="Un abrigo color marron con un fondo color amarillo "></img>
+                <img class="w-100 img-fluid d-none d-xl-block" src="./assets/Desktop/categorias/categoria-calzados.png" class="card-img-top" alt="Un abrigo color marron con un fondo color amarillo "></img>
+                 <div style="background-color:black" class="card-header">
+                    <p style="color: white" class="text-center m-1">Calzados</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-6 col-md-4 col-xxl-2">
+            <div class="card">
+               <img class="w-100 img-fluid d-md-none d-lg-none d-xl-none" src="./assets/Mobile/categorias/categoria-camisetas.png" class="card-img-top" alt="Un abrigo color marron con un fondo color amarillo "></img>
+                <img class="w-100 img-fluid d-none d-md-block d-xl-none" src="./assets/Tablet/categorias/categoria-camisetas.png" class="card-img-top" alt="Un abrigo color marron con un fondo color amarillo "></img>
+                <img class="w-100 img-fluid d-none d-xl-block" src="./assets/Desktop/categorias/categoria-camisetas.png" class="card-img-top" alt="Un abrigo color marron con un fondo color amarillo "></img>
+                 <div style="background-color:black" class="card-header">
+                    <p style="color: white" class="text-center m-1">Camisetas</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-6 col-md-4 col-xxl-2">
+            <div class="card rounded-0 border-0">
+                <img class="w-100 img-fluid d-md-none d-lg-none d-xl-none" src="./assets/Mobile/categorias/categoria-carteras.png" class="card-img-top" alt="Un abrigo color marron con un fondo color amarillo "></img>
+                <img class="w-100 img-fluid d-none d-md-block d-xl-none" src="./assets/Tablet/categorias/categoria-carteras.png" class="card-img-top" alt="Un abrigo color marron con un fondo color amarillo "></img>
+                <img class="w-100 img-fluid d-none d-xl-block" src="./assets/Desktop/categorias/categoria-carteras.png" class="card-img-top" alt="Un abrigo color marron con un fondo color amarillo "></img>
+                <div style="background-color:black" class="card-header">
+                        <p style="color: white" class="text-center m-1">Carteras</p>
+                    </div>
+            </div>
+        </div>
+
+        <div class="col-6 col-md-4 col-xxl-2">
+            <div class="card rounded-0 border-0">
+                <img class="w-100 img-fluid d-md-none d-lg-none d-xl-none" src="./assets/Mobile/categorias/categoria-gafas.png" class="card-img-top" alt="Un abrigo color marron con un fondo color amarillo "></img>
+                <img class="w-100 img-fluid d-none d-md-block d-xl-none" src="./assets/Tablet/categorias/categoria-gafas.png" class="card-img-top" alt="Un abrigo color marron con un fondo color amarillo "></img>
+                <img class="w-100 img-fluid d-none d-xl-block" src="./assets/Desktop/categorias/categoria-gafas.png" class="card-img-top" alt="Un abrigo color marron con un fondo color amarillo "></img>
+                <div style="background-color:black" class="card-header">
+                    <p style="color: white" class="text-center m-1">Gafas</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-6 col-md-4 col-xxl-2">
+            <div class="card">
+                <img class="w-100 img-fluid d-md-none d-lg-none d-xl-none" src="./assets/Mobile/categorias/categoria-pantalones.png" class="card-img-top" alt="Un abrigo color marron con un fondo color amarillo "></img>
+                <img class="w-100 img-fluid d-none d-md-block d-xl-none" src="./assets/Tablet/categorias/categoria-pantalones.png" class="card-img-top" alt="Un abrigo color marron con un fondo color amarillo "></img>
+                <img class="w-100 img-fluid d-none d-xl-block" src="./assets/Desktop/categorias/categoria-pantalones.png" class="card-img-top" alt="Un abrigo color marron con un fondo color amarillo "></img>
+                <div style="background-color:black" class="card-header">
+                    <p style="color: white" class="text-center m-1">Pantalones</p>
+                </div>
+            </div>
+        </div>
+
+    </div>
+
+    <h2 class=" container text-center my-3 mt-xl-5">¡Productos que están en Alta!</h2>
+
+    <div class="container row mx-auto">
+        <div class="col-12 col-md-6 col-xxl-4 pb-4">
+            <div class="card rounded-0 border-0">
+                <img class=" w-100 d-md-none d-lg-none d-xl-none" src="./assets/Mobile/productos/camiseta.png" alt="Un joven modelo masculino vistiendo una camiseta caqui con un fondo color gris"></img>
+                 <img class="w-100 img-fluid d-none d-md-block d-xl-none" src="./assets/Tablet/productos/camiseta.png" alt="Un joven modelo masculino vistiendo una camiseta blanca con un fondo color rosa"></img>
+                <img class="w-100 img-fluid d-none d-xl-block" src="./assets/Desktop/productos/camiseta.png" alt="Un joven modelo masculino vistiendo una camiseta blanca con un fondo color rosa"></img>
+                <div class="card-body">
+                    <h5 class="card-title">Camiseta Confort</h5>
+                    <p class="card-text">Multicolores y de varios tamaños. Tela de algodón 100% fresca para el verano. Diseño unisex.</p>
+                    <p>$25</p>
+                    <a href="#" class="btn btn-primary">Ver más</a>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-12 col-md-6 col-xxl-4 pb-4">
+            <div class="card">
+                <img class="w-100 img-fluid d-md-none d-lg-none d-xl-none" src="./assets/Mobile/productos/pantalon.png" alt="una joven modelo femenina vistiendo un pantalon rosa y una blusa cafe"></img>
+                 <img class="w-100 img-fluid d-none d-md-block d-xl-none" src="./assets/Tablet/productos/pantalon.png" alt="una joven modelo femenina vistiendo un pantalon rosa y una blusa cafe"></img>
+                <img class="w-100 img-fluid d-none d-xl-block" src="./assets/Desktop/productos/pantalon.png" alt="una joven modelo femenina vistiendo un pantalon rosa y una blusa cafe"></img>
+                <div class="card-body">
+                    <h5 class="card-title">Pantalón de Sastre</h5>
+                    <p class="card-text">Modelo Wide Leg de sastrería en lino. ¡Una pieza para toda la vida!</p>
+                    <p>$30</p>
+                    <a href="#" class="btn btn-primary">Ver más</a>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-12 col-md-6 col-xxl-4 pb-4">
+            <div class="card">
+                <img class="w-100 img-fluid d-md-none d-lg-none d-xl-none" src="./assets/Mobile/productos/tenis.png" alt="Un joven modelo masculino vistiendo unos tenis color blanco con un fondo color negro"></img>
+                 <img class="w-100 img-fluid d-none d-md-block d-xl-none" src="./assets/Tablet/productos/tenis.png" alt="Un joven modelo masculino vistiendo unos tenis color blanco con un fondo color amarillo"></img>
+                <img class="w-100 img-fluid d-none d-xl-block" src="./assets/Desktop/productos/tenis.png" alt="Un joven modelo masculino vistiendo unos tenis color blanco con un fondo color amarillo"></img>
+                <div class="card-body">
+                    <h5 class="card-title">Tenis Chunky</h5>
+                    <p class="card-text">Sneakers casuales con suela más alta y diseño robusto. Modelo unisex..</p>
+                    <p>$30</p>
+                    <a href="#" class="btn btn-primary">Ver más</a>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-12 col-md-6 col-xxl-4 pb-4">
+            <div class="card">
+                <img class="w-100 img-fluid d-md-none d-lg-none d-xl-none" src="./assets/Mobile/productos/chaqueta-jeans.png" alt="Una joven modelo femenina vistiendo un abrigo color marron con un fondo color azul"></img>
+                 <img class="w-100 img-fluid d-none d-md-block d-xl-none" src="./assets/Tablet/productos/chaqueta-jeans.png" alt="Una joven modelo femenina vistiendo un abrigo color marron con un fondo color azul"></img>
+                <img class="w-100 img-fluid d-none d-xl-block" src="./assets/Desktop/productos/chaqueta-jeans.png" alt="Una joven modelo femenina vistiendo un abrigo color marron con un fondo color azul"></img>
+                <div class="card-body">
+                    <h5 class="card-title">Chaqueta Jeans</h5>
+                    <p class="card-text">Modelo unisex oversize con cuello de gamuza. ¡Atemporal y auténtica!</p>
+                    <p>$50</p>
+                    <a href="#" class="btn btn-primary">Ver más</a>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-12 col-md-6 col-xxl-4 pb-4">
+            <div class="card">
+                <img class="w-100 img-fluid d-md-none d-lg-none d-xl-none" src="./assets/Mobile/productos/gafas.png" alt="Una joven modelo femenina vistiendo unas gafas de sol con un fondo color azul"></img>
+                 <img class="w-100 img-fluid d-none d-md-block d-xl-none" src="./assets/Tablet/productos/gafas.png" alt="Una joven modelo femenina vistiendo unas gafas de sol con un fondo color azul"></img>
+                <img class="w-100 img-fluid d-none d-xl-block" src="./assets/Desktop/productos/gafas.png" alt="Una joven modelo femenina vistiendo unas gafas de sol con un fondo color azul"></img>
+                <div class="card-body">
+                    <h5 class="card-title">Gafas Retro</h5>
+                    <p class="card-text">Montura metálica en grafito con lentes redondeadas. ¡Upgrade a tu estilo!</p>
+                    <p>$40</p>
+                    <a href="#" class="btn btn-primary">Ver más</a>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-12 col-md-6 col-xxl-4 pb-4">
+            <div class="card">
+                <img class="w-100 img-fluid d-md-none d-lg-none d-xl-none" src="./assets/Mobile/productos/cartera.png" alt="Una joven modelo femenina vistiendo una cartera color beige con un fondo color azul"></img>
+                 <img class="w-100 img-fluid d-none d-md-block d-xl-none" src="./assets/Tablet/productos/cartera.png" alt="Una joven modelo femenina vistiendo una cartera color beige con un fondo color azul"></img>
+                <img class="w-100 img-fluid d-none d-xl-block" src="./assets/Desktop/productos/cartera.png" alt="Una joven modelo femenina vistiendo una cartera color beige con un fondo color azul"></img>
+                <div class="card-body">
+                    <h5 class="card-title">Cartera Camel</h5>
+                    <p class="card-text">Bolso camel en cuero sintético de alta duración. ¡Ideal para acompañarte toda la vida!</p>
+                    <p>$55</p>
+                    <a href="#" class="btn btn-primary">Ver más</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <section class="pb-4 bg-dark">
+        <h2 class="text-center py-4 text-white">Conoce todas nuestras facilidades</h2>
+        <div class="d-flex flex-column flex-lg-row align-items-center justify-content-center gap-4 px-3">
+            <div class="div-facilidades d-flex align-items-center">
+                <div class="fs-1 text-warning"><i class="bi bi-x-diamond"></i></div>
+                <div class="ms-3">
+                    <div class="mb-1 text-warning">PAGUE EN CUOTAS</div>
+                    <div class="texto-menor text-white">Realiza tus compras con tarjeta de crédito y paga en hasta 12 cuotas</div>
+                </div>
+
+            </div>
+            <div class="div-facilidades d-flex align-items-center">
+                <div class="fs-1 text-warning"><i class="bi bi-arrow-repeat"></i></div>
+                <div class="ms-3">
+                    <div class="mb-1 text-warning">CAMBIO GRATIS</div>
+                    <div class="texto-menor text-white">Cambio sin costo en hasta 30 días</div>
+                </div>
+            </div>
+            <div class="div-facilidades d-flex align-items-center">
+                <div class="fs-1 text-warning"><i class="bi bi-flower1"></i></div>
+                <div class="ms-3">
+                    <div class="mb-1 text-warning">SOSTENIBILIDAD</div>
+                    <div class="texto-menor text-white">Moda responsable que respeta el medio ambiente.</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <form class="container border border-secondary my-3 p-3 mt-xl-5 text-center div-novedades mx-auto">
+        <h5>¿Quieres recibir nuestras novedades, promociones exclusivas y un 10% de descuento en tu primera
+            compra?¡Regístrate!</h5>
+        <div class="input-group my-3">
+            <input type="email" class="form-control border-secondary rounded-0"
+                placeholder="Ingresa tu correo electrónico" aria-label="Ingresa tu correo electrónico"
+                aria-describedby="button-addon2" />
+            <button type="button" id="button-addon2">Enviar</button>
+        </div>
+    </form>
+
+    <footer>
+        <p class="text-center py-3">2024 <i class="bi bi-c-circle"></i> Desarrollado por Alura | Proyecto ficticio sin
+            fines comerciales</p>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-C6RzsynM9kWDrMNeT87bh95OGNyZPhcTNXj1NW7RuBCsyN/o0jlpcV8Qyq46cDfL"
+        crossorigin="anonymous"></script>
+</body>
+
+
+</html>
